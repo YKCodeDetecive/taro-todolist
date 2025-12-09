@@ -55,7 +55,7 @@ npm run dev:h5
 
 ```shell
 npm run build:weapp
-npm run build:h5> 具体命令可根据你的项目脚本调整，确保已全局安装 Taro CLI：`npm install -g @tarojs/cli`
+npm run build:h5
 ```
 
 ## 📱 功能概览
