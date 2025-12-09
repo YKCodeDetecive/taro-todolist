@@ -1,0 +1,13 @@
+{
+  "miniprogramRoot": "./",
+  "projectname": "todos6",
+  "description": "待做清单6",
+  "appid": "touristappid",
+  "setting": {
+    "urlCheck": true,
+    "es6": false,
+    "postcss": false,
+    "minified": false
+  },
+  "compileType": "miniprogram"
+}
